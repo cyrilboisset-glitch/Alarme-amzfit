@@ -1,0 +1,28 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 1093271,
+    "appName": "Test reveil",
+    "appType": "app",
+    "version": { "code": 1, "name": "0.1.0" },
+    "icon": "icon.png",
+    "vender": "perso",
+    "description": "Test de fiabilite des alarmes"
+  },
+  "permissions": ["device:os.alarm", "device:os.local_storage"],
+  "runtime": {
+    "apiVersion": { "compatible": "4.2", "target": "4.2", "minVersion": "4.2" }
+  },
+  "targets": {
+    "common": {
+      "module": {
+        "page": { "pages": ["page/index", "page/ring"] }
+      },
+      "platforms": [{ "st": "r" }],
+      "designWidth": 480
+    }
+  },
+  "i18n": { "fr-FR": { "appName": "Test reveil" }, "en-US": { "appName": "Test reveil" } },
+  "defaultLanguage": "fr-FR",
+  "debug": false
+}

@@ -1,0 +1,6 @@
+{
+  "name": "test-reveil",
+  "version": "0.1.0",
+  "private": true,
+  "devDependencies": { "@zeppos/device-types": "^4.0.0" }
+}
